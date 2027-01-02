@@ -272,15 +272,6 @@ under the License.
       <timezone>Europe/Warsaw</timezone>
     </developer>
     <developer>
-      <id>stephenc</id>
-      <name>Stephen Connolly</name>
-      <email>stephenc@apache.org</email>
-      <roles>
-        <role>PMC Member</role>
-      </roles>
-      <timezone>0</timezone>
-    </developer>
-    <developer>
       <id>slachiewicz</id>
       <name>Sylwester Lachiewicz</name>
       <email>slachiewicz@apache.org</email>
@@ -288,6 +279,15 @@ under the License.
         <role>PMC Member</role>
       </roles>
       <timezone>Europe/Warsaw</timezone>
+    </developer>
+    <developer>
+      <id>stephenc</id>
+      <name>Stephen Connolly</name>
+      <email>stephenc@apache.org</email>
+      <roles>
+        <role>PMC Member</role>
+      </roles>
+      <timezone>0</timezone>
     </developer>
     <developer>
       <id>struberg</id>
@@ -419,6 +419,15 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>-8</timezone>
+    </developer>
+    <developer>
+      <id>elharo</id>
+      <name>Elliotte Rusty Harold</name>
+      <email>elharo@apache.org</email>
+      <roles>
+        <role>Committer</role>
+      </roles>
+      <timezone>America/New_York</timezone>
     </developer>
     <developer>
       <id>eolivelli</id>
@@ -581,18 +590,18 @@ under the License.
       <timezone>Europe/Berlin</timezone>
     </developer>
     <developer>
-      <id>snicoll</id>
-      <name>Stephane Nicoll</name>
-      <email>snicoll@apache.org</email>
+      <id>simonetripodi</id>
+      <name>Simone Tripodi</name>
+      <email>simonetripodi@apache.org</email>
       <roles>
         <role>Committer</role>
       </roles>
       <timezone>+1</timezone>
     </developer>
     <developer>
-      <id>simonetripodi</id>
-      <name>Simone Tripodi</name>
-      <email>simonetripodi@apache.org</email>
+      <id>snicoll</id>
+      <name>Stephane Nicoll</name>
+      <email>snicoll@apache.org</email>
       <roles>
         <role>Committer</role>
       </roles>
@@ -635,15 +644,6 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>+1</timezone>
-    </developer>
-    <developer>
-      <id>elharo</id>
-      <name>Elliotte Rusty Harold</name>
-      <email>elharo@apache.org</email>
-      <roles>
-        <role>Committer</role>
-      </roles>
-      <timezone>America/New_York</timezone>
     </developer>
     <!--End Committers-->
 
